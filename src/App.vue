@@ -33,7 +33,7 @@
 </template>
 
 <script>
-import Sidebar from './components/sidebar.vue'
+import Sidebar from './components/Sidebar.vue'
 import DeviceGrid from './components/DeviceGrid.vue'
 
 export default {
